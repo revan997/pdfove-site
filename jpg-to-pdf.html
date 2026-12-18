@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JPG to PDF Converter Online Free — Images to PDF | PDFove</title>
+<meta name="description" content="Convert JPG, PNG and WebP images to PDF free in your browser. Reorder pages, choose A4 or Letter, portrait or landscape. No upload — files stay on your device.">
+<link rel="canonical" href="https://ilovepdf.cmd.page/jpg-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDFove">
+<meta property="og:title" content="JPG to PDF Converter Online Free — Images to PDF | PDFove">
+<meta property="og:description" content="Convert JPG, PNG and WebP images to PDF free in your browser. Reorder pages, choose A4 or Letter, portrait or landscape. No upload — files stay on your device.">
+<meta property="og:url" content="https://ilovepdf.cmd.page/jpg-to-pdf.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- ANALYTICS PLACEHOLDER: insert analytics tag for ilovepdf.cmd.page here (do not reuse another site's ID) -->
+
+</head>
+<body>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JPG to PDF \u2014 PDFove", "description": "Convert JPG, PNG and WebP images to PDF free in your browser. Reorder pages, choose A4 or Letter, portrait or landscape. No upload \u2014 files stay on your device.", "url": "https://ilovepdf.cmd.page/jpg-to-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I convert JPG to PDF for free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. PDFove is free and runs in your browser, so there is no account, no watermark and no upload."}}, {"@type": "Question", "name": "Which image formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "JPG, PNG and WebP work best; GIF and BMP are converted automatically. HEIC is not supported yet."}}, {"@type": "Question", "name": "Are my photos uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Conversion happens locally on your device, so your images never leave it."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovepdf.cmd.page/"}, {"@type": "ListItem", "position": 2, "name": "JPG to PDF", "item": "https://ilovepdf.cmd.page/jpg-to-pdf.html"}]}</script>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="/"><span class="mark">P</span>PDF<em>ove</em></a>
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+<nav id="mainNav">
+<a href="/">Home</a>
+<a href="/#tools">All Tools</a>
+<a href="/#tools" data-cat="to-pdf">Convert to PDF</a>
+<a href="/#tools" data-cat="from-pdf">Convert from PDF</a>
+<a href="/pricing.html">Pricing</a>
+<a href="/faq.html">FAQ</a>
+<select class="lang" aria-label="Language"><option selected>EN</option><option>ID</option><option>ES</option><option>DE</option></select>
+<a class="btn" href="/#tools">Start Converting</a>
+</nav></div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/#tools">All Tools</a> › JPG to PDF</nav>
+<div class="toolhero"><h1>JPG to PDF Converter</h1><p>Combine JPG, PNG or WebP images into one PDF. Reorder them, pick page size and orientation, and download — everything runs locally in your browser, so your photos are never uploaded.</p></div>
+<div class="panel">
+<div class="drop" id="drop" role="button" tabindex="0" aria-label="Upload files">
+<div class="big">Drop images here</div>
+<div class="small">JPG, PNG, WebP, GIF or BMP · multiple files supported</div>
+<p style="margin-top:18px"><span class="btn">Browse Files</span></p>
+<input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp" multiple hidden>
+</div>
+<ul class="filelist" id="fileList"></ul>
+<div class="settings">
+ <div><label for="pageSize">Page size</label><select id="pageSize"><option value="a4">A4</option><option value="letter">Letter</option><option value="fit">Fit image size</option></select></div>
+ <div><label for="orient">Orientation</label><select id="orient"><option value="portrait">Portrait</option><option value="landscape">Landscape</option><option value="auto">Auto (per image)</option></select></div>
+ <div><label for="margin">Margin</label><select id="margin"><option value="0">None</option><option value="24" selected>Small</option><option value="48">Large</option></select></div>
+ <div><label for="fitMode">Image fit</label><select id="fitMode"><option value="fit">Fit whole image</option><option value="fill">Fill page (crop)</option></select></div></div>
+<div class="actions"><button class="btn" id="convertBtn">Convert to PDF</button></div>
+<div class="progress" id="progress"><i id="progressFill"></i></div>
+<p class="status" id="status" role="status"></p>
+<div class="result" id="result"></div>
+<div class="note">🔒 <strong>Private by design:</strong> your files are processed entirely in your browser and are never uploaded to a server.</div>
+</div>
+<div class="ad-slot" aria-label="Advertisement space">Advertisement</div>
+<section><h2>How to use JPG to PDF</h2><div class="prose"><ol><li>Drop your images into the box above, or click to browse.</li><li>Reorder pages with the ↑ ↓ arrows and choose page size, orientation, margin and fit.</li><li>Click “Convert to PDF” — the file downloads instantly. Nothing is uploaded.</li></ol></div></section>
+<section><h2>JPG to PDF FAQ</h2><div class="faq"><details><summary>Can I convert JPG to PDF for free?</summary><p>Yes. PDFove is free and runs in your browser, so there is no account, no watermark and no upload.</p></details><details><summary>Which image formats are supported?</summary><p>JPG, PNG and WebP work best; GIF and BMP are converted automatically. HEIC is not supported yet.</p></details><details><summary>Are my photos uploaded to a server?</summary><p>No. Conversion happens locally on your device, so your images never leave it.</p></details></div></section>
+<section><h2>Related Tools</h2><div class="lead">More free tools that run in your browser.</div>
+<div class="grid"><a class="card tool-card" data-cat="from-pdf" data-name="pdf to jpg" href="/pdf-to-jpg.html"><div class="ico">🌄</div><h3>PDF to JPG</h3><p>Convert every PDF page into a JPG image, singly or as a ZIP.</p><div class="fmt">PDF → JPG images</div></a><a class="card tool-card" data-cat="organize" data-name="merge pdf" href="/merge-pdf.html"><div class="ico">🧩</div><h3>Merge PDF</h3><p>Combine several PDF files into one document in any order.</p><div class="fmt">PDF + PDF → PDF</div></a><a class="card tool-card" data-cat="organize" data-name="compress pdf" href="/compress-pdf.html"><div class="ico">🗜️</div><h3>Compress PDF</h3><p>Shrink PDF file size with low, medium or high compression.</p><div class="fmt">PDF → smaller PDF</div></a><a class="card tool-card" data-cat="to-pdf" data-name="word to pdf" href="/word-to-pdf.html"><div class="ico">📘</div><h3>Word to PDF</h3><p>Convert Word documents (.docx) to PDF with readable layout.</p><div class="fmt">DOCX → PDF</div></a></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="/" style="color:#fff"><span class="mark">P</span>PDF<em>ove</em></a>
+<p style="margin-top:14px;font-size:.95rem">Free online PDF tools that run entirely in your browser. Your files never leave your device.</p></div>
+<div><h4>Tools</h4><a href="/jpg-to-pdf.html">JPG to PDF</a><a href="/merge-pdf.html">Merge PDF</a><a href="/compress-pdf.html">Compress PDF</a><a href="/pdf-to-word.html">PDF to Word</a><a href="/#tools">All Tools</a></div>
+<div><h4>Company</h4><a href="/about.html">About Us</a><a href="/contact.html">Contact</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></div>
+<div><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/sitemap.xml">Sitemap</a></div>
+</div>
+<div class="base"><span>© 2026 PDFove. All rights reserved.</span><span>Files are processed locally in your browser — nothing is uploaded.</span></div>
+</div></footer>
+<script src="/assets/app.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script>
+var files=[];
+PDFove.dropzone("drop","fileInput",function(fs){
+  var imgs=fs.filter(function(f){return /^image\//.test(f.type);});
+  if(!imgs.length){ PDFove.status("Please choose image files (JPG, PNG, WebP, GIF or BMP).","err"); return; }
+  files=files.concat(imgs); PDFove.renderList("fileList",files);
+  PDFove.status(files.length+" image(s) ready. Reorder with the arrows, then convert.","info");
+});
+async function embedImage(pdf,file){
+  var bytes=new Uint8Array(await file.arrayBuffer());
+  if(file.type==="image/jpeg") return pdf.embedJpg(bytes);
+  if(file.type==="image/png") return pdf.embedPng(bytes);
+  var bmp=await createImageBitmap(file);
+  var c=document.createElement("canvas"); c.width=bmp.width; c.height=bmp.height;
+  c.getContext("2d").drawImage(bmp,0,0);
+  var blob=await new Promise(function(r){c.toBlob(r,"image/jpeg",0.92);});
+  return pdf.embedJpg(new Uint8Array(await blob.arrayBuffer()));
+}
+document.getElementById("convertBtn").addEventListener("click",async function(){
+  if(!files.length){ PDFove.status("Add at least one image first.","err"); return; }
+  PDFove.busy("convertBtn",true,"Converting…"); PDFove.progress(5);
+  try{
+    var pdf=await PDFLib.PDFDocument.create();
+    var sizes={a4:[595.28,841.89],letter:[612,792]};
+    var margin=parseFloat(document.getElementById("margin").value);
+    var orient=document.getElementById("orient").value;
+    var fitMode=document.getElementById("fitMode").value;
+    var ps=document.getElementById("pageSize").value;
+    for(var i=0;i<files.length;i++){
+      var img=await embedImage(pdf,files[i]);
+      var pw,ph;
+      if(ps==="fit"){ pw=img.width; ph=img.height; }
+      else{
+        pw=sizes[ps][0]; ph=sizes[ps][1];
+        var land = orient==="landscape" || (orient==="auto" && img.width>img.height);
+        if(land){ var t=pw; pw=ph; ph=t; }
+      }
+      var page=pdf.addPage([pw,ph]);
+      var aw=pw-margin*2, ah=ph-margin*2;
+      var scale = fitMode==="fill" ? Math.max(aw/img.width,ah/img.height) : Math.min(aw/img.width,ah/img.height);
+      var w=img.width*scale, h=img.height*scale;
+      page.drawImage(img,{x:(pw-w)/2,y:(ph-h)/2,width:w,height:h});
+      PDFove.progress(5+90*(i+1)/files.length);
+    }
+    var out=await pdf.save();
+    PDFove.download(new Blob([out],{type:"application/pdf"}),"images.pdf");
+    PDFove.progress(100);
+    PDFove.status("Done! Your PDF with "+files.length+" page(s) has downloaded.","ok");
+  }catch(e){ PDFove.status("Conversion failed: "+e.message,"err"); }
+  PDFove.busy("convertBtn",false,"Convert to PDF");
+});
+</script>
+</body></html>
